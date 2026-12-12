@@ -5,12 +5,31 @@
 Code that reproduces the numerical results and figures of
 
 > W. Rahmaniar and B. Ramzan,
-> Information Capacity Decoherence: A Temporal-Memory Bound on Quantum Coherence,
-> accepted for publication in Annals of Physics.
+> Information capacity decoherence: A temporal-memory bound on quantum coherence,
+> Annals of Physics 497, 170864 (2027).
+> https://doi.org/10.1016/j.aop.2026.170864
 
-Everything here is exact diagonalization of six-site spin-1/2 chains together
-with the decoherent-histories construction defined in the paper. The scripts
-depend only on NumPy, SciPy and Matplotlib.
+## Purpose
+
+The paper proposes information capacity decoherence (ICD), a framework in which
+the time a bounded system can keep quantum coherence is limited by its finite
+capacity to store temporal information. Past memory, present structure and
+future branching share one information budget, which the Bekenstein limit
+bounds and which the system spends at the Margolus–Levitin rate. The result is
+a capacity-limited coherence time
+$`\tau_{\mathrm{cap}} \le (\pi^2/\ln 2)\,R/(c\chi)`$, where the complexity
+factor $`\chi`$ grows with the history entropy that the system produces in each
+orthogonalization interval. Within the paper's assumptions the bound depends on
+internal organization as well as on mass: two systems of equal mass, size and
+isolation receive different coherence-time bounds when their branching
+complexity differs.
+
+This repository computes that branching rate for six-site spin chains, from the
+Hamiltonian, the initial state and the coarse-graining family, by exact
+diagonalization and decoherent histories. It reproduces Tables 7 and 8,
+Figures 1 to 5, the diagnostics of Appendix B, and the history-space evaluation
+of the dephasing generator in Section 6.4, and its scripts depend only on
+NumPy, SciPy and Matplotlib.
 
 No quantity is tuned to reproduce an observation. There is one least-squares
 fit in the code, in `icd_toy_model.py`, which extracts the OTOC growth rate
@@ -120,6 +139,26 @@ that every complexity factor reproduces `(E_dyn / E_cap) * h_hist * tau_ML`.
 
 `numcheck_r2.py` is the independent check of the analytic statements and of the
 table arithmetic, and prints `ALL PASS`.
+
+## How to cite
+
+If you use this code, please cite the paper:
+
+> W. Rahmaniar and B. Ramzan, Information capacity decoherence: A
+> temporal-memory bound on quantum coherence, Annals of Physics 497, 170864
+> (2027). https://doi.org/10.1016/j.aop.2026.170864
+
+```bibtex
+@article{rahmaniar2027information,
+  author  = {Rahmaniar, Wahyu and Ramzan, Bilal},
+  title   = {Information capacity decoherence: {A} temporal-memory bound on quantum coherence},
+  journal = {Annals of Physics},
+  volume  = {497},
+  pages   = {170864},
+  year    = {2027},
+  doi     = {10.1016/j.aop.2026.170864}
+}
+```
 
 ## License
 
