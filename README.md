@@ -61,9 +61,6 @@ python make_figure5.py   # new_fig5.eps/.png   branching rate and complexity fac
 python make_figure_b.py  # new_fig6, new_fig7  Figures B.1 and B.2 of Appendix B
 ```
 
-Figure files are not kept in the repository. Each figure script writes its
-figure to the working directory as `.eps` and `.png`.
-
 `history_check.py` and `fig2_data.py` each take a few minutes, since they
 propagate branch vectors for eight and seven coarse-grainings over twelve
 disorder realizations. Their results are committed as `history_check.json` and
