@@ -40,7 +40,7 @@ conditions and are not fitted to the curves.
 ## Install and run
 
 ```bash
-git clone https://github.com/wahyurahmaniar/Information-capacity-decoherence.git
+git clone https://github.com/wahyurahmaniar/information-capacity-decoherence.git
 cd Information-capacity-decoherence
 pip install -r requirements.txt
 
