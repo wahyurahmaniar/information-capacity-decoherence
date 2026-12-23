@@ -41,7 +41,7 @@ conditions and are not fitted to the curves.
 
 ```bash
 git clone https://github.com/wahyurahmaniar/information-capacity-decoherence.git
-cd Information-capacity-decoherence
+cd information-capacity-decoherence
 pip install -r requirements.txt
 
 python history_check.py > history_check.json   # Table 8, and inputs to Figures 2(b) and 4
